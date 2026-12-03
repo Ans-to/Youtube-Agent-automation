@@ -71,9 +71,9 @@
       "region": "wide",
       "props": {
         "items": [
-          "PRESSURE FALLS",
-          "TRAPPED AIR EXPANDS",
-          "LUNGS CAN BE INJURED"
+          "Air expands",
+          "Holding breath",
+          "Lung injury"
         ]
       },
       "lines": [
@@ -107,8 +107,8 @@
       "template": "fork-paths",
       "region": "spread",
       "props": {
-        "left": "YES\nThe body may swell",
-        "right": "NO\nYou won’t freeze instantly"
+        "left": "You may swell",
+        "right": "Freezing takes longer"
       },
       "lines": [
         {
@@ -125,14 +125,14 @@
       "region": "wide",
       "props": {
         "items": [
-          "RESTORE PRESSURE",
-          "RESTORE OXYGEN",
-          "GET URGENT CARE"
+          "Pressure",
+          "oxygen",
+          "urgent care"
         ]
       },
       "lines": [
         {
-          "text": "Rapid repressurization might save you."
+          "text": "Pressure, oxygen, urgent care—rapid repressurization might save you."
         }
       ]
     },
@@ -144,11 +144,11 @@
       "template": "stamp-lockup",
       "region": "statement",
       "props": {
-        "text": "A SPACESUIT IS LIFE SUPPORT"
+        "text": "A suit supplies pressure and oxygen"
       },
       "lines": [
         {
-          "text": "A suit supplies pressure and oxygen—life support."
+          "text": "A spacesuit is life support. It supplies pressure and oxygen."
         }
       ]
     }
