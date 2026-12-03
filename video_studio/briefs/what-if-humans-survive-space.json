@@ -53,8 +53,8 @@
       "template": "fork-paths",
       "region": "spread",
       "props": {
-        "left": "MYTH\\nExplode?",
-        "right": "REALITY\\nVacuum kills"
+        "left": "MYTH\nYou wouldn’t explode",
+        "right": "REALITY\nVacuum kills"
       },
       "lines": [
         {
