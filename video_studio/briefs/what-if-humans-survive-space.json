@@ -5,6 +5,7 @@
   "hookType": "question",
   "look": "dark",
   "fps": 30,
+  "narration_rate": 1.0,
   "thumbnail": {
     "line": "SPACE WITHOUT A SUIT?",
     "section": "opening"
