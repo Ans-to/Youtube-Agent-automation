@@ -1,0 +1,158 @@
+{
+  "slug": "what-if-humans-survive-space",
+  "title": "Could You Survive in Space Without a Spacesuit?",
+  "promise": "Separate the movie myths from the real, seconds-long risks of vacuum exposure.",
+  "hookType": "question",
+  "look": "dark",
+  "fps": 30,
+  "thumbnail": {
+    "line": "SPACE WITHOUT A SUIT?",
+    "section": "opening"
+  },
+  "tags": [
+    "what if",
+    "space survival",
+    "human body in space",
+    "vacuum exposure",
+    "spacesuit",
+    "NASA",
+    "space science"
+  ],
+  "hashtags": [
+    "space",
+    "science",
+    "whatif"
+  ],
+  "sources": [
+    "https://imagine.gsfc.nasa.gov/ask_astro/space_travel.html",
+    "https://ntrs.nasa.gov/api/citations/20140008287/downloads/20140008287.pdf"
+  ],
+  "sections": [
+    {
+      "id": "the-question",
+      "kind": "hook",
+      "heading": "The question",
+      "situation": "opening-claim",
+      "template": "kinetic-headline",
+      "region": "statement",
+      "props": {
+        "text": "WHAT IF YOU FACED SPACE WITHOUT A SUIT?"
+      },
+      "lines": [
+        {
+          "text": "What if you faced space without a spacesuit?"
+        }
+      ]
+    },
+    {
+      "id": "the-myth",
+      "kind": "stake",
+      "heading": "Not an explosion",
+      "situation": "make-a-comparison",
+      "template": "fork-paths",
+      "region": "spread",
+      "props": {
+        "left": "MOVIE MYTH\nInstant explosion",
+        "right": "REALITY\nVacuum is deadly"
+      },
+      "lines": [
+        {
+          "text": "You wouldn’t explode, but vacuum is deadly."
+        }
+      ]
+    },
+    {
+      "id": "pressure-and-lungs",
+      "kind": "section",
+      "heading": "Pressure disappears",
+      "situation": "show-a-sequence",
+      "template": "matrix-grid",
+      "region": "wide",
+      "props": {
+        "items": [
+          "PRESSURE FALLS",
+          "TRAPPED AIR EXPANDS",
+          "LUNGS CAN BE INJURED"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Trapped air expands. Holding your breath risks lung injury."
+        }
+      ]
+    },
+    {
+      "id": "the-oxygen-clock",
+      "kind": "section",
+      "heading": "A brief window",
+      "situation": "explain-a-number",
+      "template": "ring-gauge",
+      "region": "spread",
+      "props": {
+        "value": 14,
+        "label": "SECONDS"
+      },
+      "lines": [
+        {
+          "text": "Without oxygen, consciousness can fade in seconds."
+        },
+        {
+          "text": "In one accident, a worker stayed conscious for about fourteen seconds."
+        }
+      ]
+    },
+    {
+      "id": "cold-and-swelling",
+      "kind": "section",
+      "heading": "Not instant ice",
+      "situation": "make-a-comparison",
+      "template": "fork-paths",
+      "region": "spread",
+      "props": {
+        "left": "YES\nThe body may swell",
+        "right": "NO\nYou won’t freeze instantly"
+      },
+      "lines": [
+        {
+          "text": "You may swell, but you won’t instantly freeze."
+        }
+      ]
+    },
+    {
+      "id": "rescue-window",
+      "kind": "payoff",
+      "heading": "Seconds matter",
+      "situation": "show-a-sequence",
+      "template": "matrix-grid",
+      "region": "wide",
+      "props": {
+        "items": [
+          "RESTORE PRESSURE",
+          "RESTORE OXYGEN",
+          "GET URGENT CARE"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Rapid repressurization and urgent care might allow survival."
+        }
+      ]
+    },
+    {
+      "id": "spacesuit",
+      "kind": "outro",
+      "heading": "Your atmosphere",
+      "situation": "punchline",
+      "template": "stamp-lockup",
+      "region": "statement",
+      "props": {
+        "text": "A SPACESUIT IS LIFE SUPPORT"
+      },
+      "lines": [
+        {
+          "text": "A spacesuit supplies pressure and oxygen. It is your atmosphere."
+        }
+      ]
+    }
+  ]
+}
