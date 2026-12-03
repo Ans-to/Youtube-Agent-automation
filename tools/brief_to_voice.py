@@ -48,6 +48,9 @@ def build(brief: dict) -> dict:
         raise ValueError("the brief has no sections")
     lines = []
     counter = 0
+    rate = float(brief.get("narration_rate", LINE_RATE))
+    if not 0.65 <= rate <= 1.2:
+        raise ValueError("narration_rate must be between 0.65 and 1.2")
     for index, section in enumerate(sections):
         if not isinstance(section, dict):
             raise ValueError(f"section {index + 1} is not an object")
@@ -73,7 +76,7 @@ def build(brief: dict) -> dict:
                 "text": text,
                 "gap_before": gap,
                 "pause_after": PAUSE_AFTER,
-                "rate": LINE_RATE,
+                "rate": rate,
             })
     return {
         "title": brief.get("title") or "Untitled",
