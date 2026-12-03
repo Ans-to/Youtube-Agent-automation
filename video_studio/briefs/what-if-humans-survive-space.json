@@ -95,7 +95,7 @@
       },
       "lines": [
         {
-          "text": "Oxygen loss causes unconsciousness within seconds. One worker stayed conscious about fourteen seconds."
+          "text": "No oxygen? You black out in seconds. One worker stayed conscious fourteen seconds."
         }
       ]
     },
@@ -132,7 +132,7 @@
       },
       "lines": [
         {
-          "text": "Pressure, oxygen, urgent care—rapid repressurization might save you."
+          "text": "Restore pressure and oxygen fast; it may save you."
         }
       ]
     },
@@ -148,7 +148,7 @@
       },
       "lines": [
         {
-          "text": "A spacesuit is life support. It supplies pressure and oxygen."
+          "text": "A spacesuit is life support: pressure and oxygen."
         }
       ]
     }
