@@ -36,11 +36,11 @@
       "template": "kinetic-headline",
       "region": "statement",
       "props": {
-        "text": "WHAT IF YOU FACED SPACE WITHOUT A SUIT?"
+        "text": "SPACE WITHOUT A SUIT?"
       },
       "lines": [
         {
-          "text": "What if you faced space without a spacesuit?"
+          "text": "Survive space without a suit?"
         }
       ]
     },
@@ -94,10 +94,7 @@
       },
       "lines": [
         {
-          "text": "Without oxygen, consciousness can fade in seconds."
-        },
-        {
-          "text": "In one accident, a worker stayed conscious for about fourteen seconds."
+          "text": "Oxygen loss causes unconsciousness within seconds. One worker stayed conscious about fourteen seconds."
         }
       ]
     },
@@ -134,7 +131,7 @@
       },
       "lines": [
         {
-          "text": "Rapid repressurization and urgent care might allow survival."
+          "text": "Rapid repressurization might save you."
         }
       ]
     },
