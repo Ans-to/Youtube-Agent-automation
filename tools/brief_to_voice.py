@@ -51,6 +51,9 @@ def build(brief: dict) -> dict:
     rate = float(brief.get("narration_rate", LINE_RATE))
     if not 0.65 <= rate <= 1.2:
         raise ValueError("narration_rate must be between 0.65 and 1.2")
+    pause_after = float(brief.get("pause_after", PAUSE_AFTER))
+    if not 0.3 <= pause_after <= 0.8:
+        raise ValueError("pause_after must be between 0.3 and 0.8 seconds")
     for index, section in enumerate(sections):
         if not isinstance(section, dict):
             raise ValueError(f"section {index + 1} is not an object")
@@ -75,7 +78,7 @@ def build(brief: dict) -> dict:
                 "scene": section_id,
                 "text": text,
                 "gap_before": gap,
-                "pause_after": PAUSE_AFTER,
+                "pause_after": pause_after,
                 "rate": rate,
             })
     return {
