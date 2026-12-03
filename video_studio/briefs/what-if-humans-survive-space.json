@@ -57,7 +57,7 @@
       },
       "lines": [
         {
-          "text": "You wouldn’t explode, but vacuum is deadly."
+          "text": "You wouldn’t explode; vacuum kills."
         }
       ]
     },
@@ -77,7 +77,7 @@
       },
       "lines": [
         {
-          "text": "Trapped air expands. Holding your breath risks lung injury."
+          "text": "Air expands; holding breath risks lung injury."
         }
       ]
     },
@@ -111,7 +111,7 @@
       },
       "lines": [
         {
-          "text": "You may swell, but you won’t instantly freeze."
+          "text": "You may swell; freezing takes longer."
         }
       ]
     },
@@ -147,7 +147,7 @@
       },
       "lines": [
         {
-          "text": "A spacesuit supplies pressure and oxygen. It is your atmosphere."
+          "text": "A suit supplies pressure and oxygen—life support."
         }
       ]
     }
