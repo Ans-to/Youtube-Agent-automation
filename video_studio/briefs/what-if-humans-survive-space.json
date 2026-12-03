@@ -53,12 +53,12 @@
       "template": "fork-paths",
       "region": "spread",
       "props": {
-        "left": "MYTH\nYou wouldn’t explode",
-        "right": "REALITY\nVacuum kills"
+        "left": "MOVIE MYTH\nInstant explosion",
+        "right": "REALITY\nVacuum is deadly"
       },
       "lines": [
         {
-          "text": "You wouldn’t explode; vacuum kills."
+          "text": "Movie myth: instant explosion. Reality: vacuum is deadly."
         }
       ]
     },
