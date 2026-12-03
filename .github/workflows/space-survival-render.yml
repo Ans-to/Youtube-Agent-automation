@@ -1,0 +1,88 @@
+name: Render space survival video
+
+on:
+  push:
+    branches:
+      - codex/what-if-humans-survive-space-20261203
+    paths:
+      - video_studio/briefs/what-if-humans-survive-space.json
+      - .github/workflows/space-survival-render.yml
+
+permissions:
+  contents: read
+
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.11'
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Install the renderer
+        working-directory: video_studio
+        run: npm ci --no-audit --no-fund
+      - name: Install the voice and media tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pillow imageio-ffmpeg kokoro-onnx onnxruntime piper-tts joe-us-piper-voice
+      - name: Fetch the narrator weights
+        run: python video_studio/kokoro_voice.py --dir "$HOME/.cache/agent-hq/kokoro"
+      - name: Configure the Piper fallback
+        run: |
+          python - <<'PY' >> "$GITHUB_ENV"
+          import os, joe_us_piper_voice
+          data = os.path.join(os.path.dirname(joe_us_piper_voice.__file__), "data")
+          model = os.path.join(data, "en_US-joe-medium.onnx")
+          assert os.path.isfile(model), model
+          print(f"AGENTHQ_VOICE_MODEL={model}")
+          PY
+      - name: Prepare the voice script
+        run: python tools/brief_to_voice.py --brief video_studio/briefs/what-if-humans-survive-space.json --out build/voice-script.json
+      - name: Preflight the script
+        run: python tools/preflight_brief.py --brief video_studio/briefs/what-if-humans-survive-space.json --work build/preflight
+      - name: Render, mix, and measure the film
+        run: |
+          python tools/render_authored_film.py \
+            --script video_studio/films/from_brief.mjs \
+            --script-args "--brief video_studio/briefs/what-if-humans-survive-space.json" \
+            --voice-script build/voice-script.json \
+            --voice-backend kokoro \
+            --voice am_michael \
+            --out build/film \
+            --width 1920 --height 1080 --delivery-height 1080 --skip-4k
+      - name: Run the craft gate
+        run: |
+          python tools/check_craft.py \
+            --script build/film/voice/lines.json \
+            --srt build/film/film.srt \
+            --title "Could You Survive in Space Without a Spacesuit?" \
+            --thumbnail-text "SPACE WITHOUT A SUIT?" \
+            --json > build/craft-report.json
+          cat build/craft-report.json
+      - name: Keep the plan and draw the thumbnail
+        run: cp build/film/build/frames/plan.json build/plan.json
+      - name: Draw the thumbnail
+        working-directory: video_studio
+        run: node films/thumbnail.mjs --brief "$GITHUB_WORKSPACE/video_studio/briefs/what-if-humans-survive-space.json" --out ../build/thumbnail.png
+      - name: Upload the film and production notes
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: space-survival-film
+          path: |
+            build/film/*.mp4
+            build/film/film.srt
+            build/plan.json
+            build/craft-report.json
+            build/thumbnail.png
+          if-no-files-found: error
+          retention-days: 30
