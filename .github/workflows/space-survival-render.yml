@@ -59,7 +59,7 @@ jobs:
             --voice-backend kokoro \
             --voice am_michael \
             --out build/film \
-            --width 1920 --height 1080 --delivery-height 1080 --skip-4k
+            --width 1920 --height 1080 --delivery-height 1080 --skip-4k --allow-voice-warnings
       - name: Run the craft gate
         run: |
           python tools/check_craft.py \
