@@ -127,7 +127,7 @@
         "items": [
           "Pressure",
           "oxygen",
-          "urgent care"
+          "repressurization"
         ]
       },
       "lines": [
@@ -144,7 +144,7 @@
       "template": "stamp-lockup",
       "region": "statement",
       "props": {
-        "text": "A suit supplies pressure and oxygen"
+        "text": "pressure and oxygen"
       },
       "lines": [
         {
