@@ -198,7 +198,6 @@ def per_film(film: dict) -> str:
 
 def build() -> str:
     films_ = films()
-    built = [film for film in films_ if film["built"]]
     sequences = {sequence(film) for film in films_ if sequence(film)}
     shared = len(films_) - len(sequences)
 

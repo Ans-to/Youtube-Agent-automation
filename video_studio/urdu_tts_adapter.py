@@ -51,13 +51,10 @@ def load_pipeline(model_id=DEFAULT_MODEL_ID, revision=DEFAULT_MODEL_REVISION):
     # inference example. Keep them here rather than importing example-only files.
     tokenizer_length = 64400
     end_of_text = 2
-    start_of_speech = tokenizer_length + 1
-    end_of_speech = tokenizer_length + 2
     start_of_human = tokenizer_length + 3
     end_of_human = tokenizer_length + 4
     end_of_ai = tokenizer_length + 6
     pad_token = tokenizer_length + 7
-    audio_tokens_start = tokenizer_length + 10
     codebook_size = 4032
     sample_rate = 22050
 

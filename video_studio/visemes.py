@@ -235,7 +235,6 @@ def estimate_visemes(signal: np.ndarray, rate: int, fps: int = 30,
     if lpc_order is None:
         lpc_order = lpc_order_for(rate)
     count = frames.shape[0]
-    hop = max(1, int(round(rate / fps)))
 
     energy = np.sqrt(np.mean(frames.astype(np.float64) ** 2, axis=1))
     # A local reference, not a global one: a quiet passage still articulates.

@@ -627,12 +627,10 @@ def main():
         content = {"title": outline["title"], "description": outline["description"],
                    "thesis": outline["thesis"], "script": script_text, "scenes": scenes}
         generated_by = "local_model_multi_pass"
-        actual_target_seconds = target_seconds
     else:
         content = fallback(topic)
         scenes = content["scenes"]
         generated_by = "deterministic_template"
-        actual_target_seconds = sum(float(scene["duration_seconds"]) for scene in scenes)
 
     for scene_index, scene in enumerate(scenes, 1):
         scene["narration_language"] = language

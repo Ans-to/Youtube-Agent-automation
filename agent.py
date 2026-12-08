@@ -68,7 +68,6 @@ Template mode cannot perform semantic summarization. The text above is an invent
 
 def build_prompt(task, kind, context, cfg):
     max_chars = int(cfg.get("runner", {}).get("max_input_chars", 6000))
-    context_limit = max(max_chars, 18000)
     return f"""Perform the task using the supplied request, local workspace context, and any AUTOMATED WEB RESEARCH section included below.
 Use these stages internally:
 Coordinator: identify goal and constraints.

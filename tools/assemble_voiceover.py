@@ -24,7 +24,7 @@ from __future__ import annotations
 
 import argparse
 import json
-import shutil
+import shutil  # noqa: F401 - retained as a compatibility surface for callers
 import subprocess
 import sys
 import tempfile

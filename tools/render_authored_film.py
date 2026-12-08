@@ -32,7 +32,6 @@ import argparse
 import json
 import re
 import shlex
-import shutil
 import statistics
 import sys
 import time
@@ -411,7 +410,7 @@ def encode_segmented(frames_dir: Path, audio: Path, output: Path, ffmpeg: str, *
             raise RuntimeError("segmented encode failed at part %d: %s"
                                % (index, (result.stderr or result.stdout or "")[-800:]))
         parts.append(part)
-        log("   part %d/%d: frames %d-%d" % (index + 1, len(parts) if False else segments,
+        log("   part %d/%d: frames %d-%d" % (index + 1, segments,
                                              start, start + count - 1))
 
     listing = work_dir / "concat.txt"

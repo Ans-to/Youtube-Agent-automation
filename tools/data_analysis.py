@@ -29,9 +29,7 @@ from __future__ import annotations
 
 import csv
 import io
-import json
 import math
-import re
 from collections import Counter
 from xml.sax.saxutils import escape
 
